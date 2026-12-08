@@ -1,16 +1,21 @@
-## Hi there 👋
-
-<!--
-**Aryapawar123/Aryapawar123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<img src="./assets/header.svg" width="100%" align="top" alt="Arya Pawar — BTech AI & ML, full-stack and GenAI developer. Python, Flutter and Next.js. Research Intern at Tata Consultancy & Services.">
+<img src="./assets/links.svg" width="100%" align="top" alt="Links">
+<a href="https://github.com/Aryapawar123"><img src="./assets/links/github.svg" width="25%" align="top" alt="GitHub"></a><a href="https://www.linkedin.com/in/aryapawar0611/"><img src="./assets/links/linkedin.svg" width="25%" align="top" alt="LinkedIn"></a><a href="mailto:arya.pawar0611@gmail.com"><img src="./assets/links/email.svg" width="25%" align="top" alt="Email"></a><a href="tel:+919082354585"><img src="./assets/links/phone.svg" width="25%" align="top" alt="Phone"></a>
+<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 0 total stars; 25 contributions in 2026, 27 all time; 0 pull requests (0 merged); current streak 0 days, longest 2 days; 0 followers; 0 forks; member since October 2023; 5 hackathon finals. Top languages: Dart, TypeScript, HTML, C++, CMake.">
+<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 25 contributions, busiest day January 31 with 6.">
+<img src="./assets/projects.svg" width="100%" align="top" alt="Projects">
+<a href="https://github.com/Aryapawar123"><img src="./assets/card-hybrid-rag.svg" width="50%" align="top" alt="Hybrid RAG System — GenAI ongoing. Multi-agent GenAI system querying 1GB+ structured and unstructured data via BGE embeddings and local LLMs. Qdrant, DuckDB, Ollama."></a><a href="https://github.com/Aryapawar123/Roamly_app_Final"><img src="./assets/card-roamly.svg" width="50%" align="top" alt="Roamly — adaptive travel app. Reality-aware adaptive travel companion that dynamically adjusts itineraries based on real-world conditions. Flutter, Dart, Firebase."></a>
+<a href="https://github.com/Aryapawar123/EDUFLOW_WEB"><img src="./assets/card-eduflow.svg" width="50%" align="top" alt="EduFlow / iLearn — edtech platform. Interactive educational web and mobile learning platform with quizzes, flashcards, AI chat, and 3D models. React, TypeScript, Firebase."></a><a href="https://github.com/Aryapawar123"><img src="./assets/card-disaster-sos.svg" width="50%" align="top" alt="Disaster SOS App — hackathon project. One-tap emergency response app with BLE proximity signaling, offline survival guides, and medical profiles. Flutter, BLE, Offline SOS."></a>
+<img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: Python, TypeScript, JavaScript, C++, Java, Dart. AI & GenAI: RAG, Multi-Agent, Ollama, BGE, Scikit-learn. Frameworks: React.js, Next.js, Node.js, Flutter, Tailwind CSS. Databases: Qdrant, DuckDB, MySQL, Redis, Firebase. Tools: Git, AWS, Figma, Spline, Power BI.">
+<img src="./assets/experience.svg" width="100%" align="top" alt="Experience: career, education and competitive highlights">
+<!-- experience:start -->
+<a href="https://www.linkedin.com/in/aryapawar0611/"><img src="./assets/experience/item-1.svg" width="100%" align="top" alt="Research Intern @ Tata Consultancy &amp; Services (2026-04..07) — GenAI / BI"></a>
+<a href="https://www.linkedin.com/in/aryapawar0611/"><img src="./assets/experience/item-2.svg" width="100%" align="top" alt="BTech AI &amp; ML @ Thakur College (9.82 CGPA) (2025-Now) — 91.07% Dip"></a>
+<a href="https://www.linkedin.com/in/aryapawar0611/"><img src="./assets/experience/item-3.svg" width="100%" align="top" alt="UI/UX &amp; Chief Designer — Website &amp; Magazine (ACM SIGAI) — Figma / 3D"></a>
+<a href="https://www.linkedin.com/in/aryapawar0611/"><img src="./assets/experience/item-4.svg" width="100%" align="top" alt="Frontend Web Developer @ Hungry Brain (2023-05..06) — React / JS"></a>
+<a href="https://github.com/Aryapawar123"><img src="./assets/experience/item-5.svg" width="100%" align="top" alt="5x Hackathon Finalist (Top 15 / 30 / 33 / 50) (Hackathons) — 5x Finalist"></a>
+<!-- experience:end -->
+<a href="https://www.linkedin.com/in/aryapawar0611/"><img src="./assets/experience/all-experience.svg" width="100%" align="top" alt="View full experience on LinkedIn"></a>
+<img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
+</p>

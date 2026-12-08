@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="80" viewBox="0 0 220 80" role="img" aria-labelledby="t d">
+<title id="t">Phone</title>
+<desc id="d">Phone: tel:+919082354585</desc>
+<style>
+@font-face{font-family:'JBM';font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAX8ABAAAAAAC9QAAAWgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiAbIBwqBmA/U1RBVF4AZBEICotMiUkBNgIkA1QLLAAEIAWEPgcgDAcbjwmjonYwSgYEf33AgVy5LSgi2eKV+tBD2jwLa2ryxnbLAoW3GGrEUF+Amz3+9RiO5TQeiv1Yb/d/TCSTiCSVREh0DY3EMJ3phGQynczdZQvlMj+fl72F3HqEDJwfzrhNnZEXEG/GiTi2XQvXciZ53EmeuASSVGsrLAAZc2fvhK5VTxTq3Wfxos9poLQ2QIdHiP4vs5evJyu5QCiMfe6ZcMBx39qv3n5HLIp4SbRMOllkbvDFBlNPJC2BRySZR9FO906jRR7qjNSMGqGUyMSPa7cWqAeEUCUEird+tfr1vWGJcZdDcyV843Ja4CSBhrtrexwdORi6k5nryzxssBRF8tJVA1hZnh5HoAoHSGpMEodzly+AN8gx5NTWz0BX0EBCdc/JfPncYU2EUC3RrhHGNTxJZ0Y2AP6FOaJBO6FSL5FqySjjKomdID4ACkzk0zaLxc1JscwogmAs3RrbhGaAjVIhMQMSPSlryDIqXDMG/6355Llj/zf93/B/LdCEQvBxjLHj5lmgF8QnIC8A1EOeFiZvfEIqBBDSiiQ8GDpWR9a3Xqtm9gsar4etXqiOJ7XcnKOics6R3MzM+a1KMf3C7yX7BYWWTtkIdUIqnzXNZndN2QFRoBnQfkqthTOPH+REeWN0wjA1M2IaH2oE9Ze5KC4SWos3O5OX3KuusmCayh2JiSqe80oFQbyaLsXybSkiZzXn520grOtKeLjBxqvAiPNctTQOjAz80jtEuaL+Uv99xC+rid2JcH49uORp545JdXyn6+6BcDxansnZWP0FGCPuj9DV1QUnCWzFycVBnonTS8dJSeNZmcq73t4Za6rL+oPru0CNVzQKSFhv+Lsx+9oeePmVimPaMIG0keVDqGWSSctMjN1iZVjTMhBDETUWsq3GsWCuo9X/UxCPVmoQoizYvwTfnBpZUkwUIpy2WhCN+jSBwEv+ZLZTAfIwdFk0WT2cz5isuFaP03gIKrgb0/dzjR+f4yBQxJPhR8bIfcURYSUWQssJLGh1woYJohUICw1CPhNC+HJ8VmwyEkbWg0GMjGGaCBqzNWFTSVJRLEsjiDIirw4m3Ga724Jb7DYlH2L60atB7zH0mv78GwDP3bbcWpHYOX7C3O0cBAJvvy1UhyQWgjbidtbGN0D6SEJNEhGVOoisaJzTc+Kch4McRAzTBG28haIsVpI1YlaStLr4k0cE3Az++sVWiVHDIphNG4xjsH6rc1HOwZjgiuDXcX4nCNUM87fw8M56nc3KzWGt/ScpXnuNb7wi4YQN/3xO7tTYqiE2OM5Ghw0FCSZjNGQZXd/s+9NFibsulRj1EZqrdPIkwxiyKSPjwz3lDOMpx+sj4VzjOZ2B/OU71bXTbtFbyjRVJsQE3QUR2Uk5KVR81Go/KQQyckZE6itgQ0TN6EzCZ2GsGrGU3hmW+YrYGpteWeoX22xQNp30NraaE+BjZ0gokZaxwYVUbKbqYSmaNWTSRjpVxwy7ZutgZCP+h25cKblyo3rxHjYQv0uNey5LaTipCSq1D1TDHsi5ooVALpRvPkaPC7cz/2/eqPgH4NfD3euXPV/e/wPtOa5UjgLBDz87D0m2v2j6XyZ0EIA3EICZFcvptjJKqMzOGHNJBqVNJTyYJ/B7bx10GunUMDTfvqnOJS/KGjyBDQ79LganRl/BhUUfgkvz5QVX6M0bVGm2TLSgPq4XlXI50YSbb57XrGXc4swQQ40zXFZaxkg5VBSQcpQjLAnOBY1EkMNHZQ02IrzHEIMNoRLDl9C/w7gMIaMMZDAczkCBPI00dJOM5KAkLUv8nVFiZOKGGEQebEYsNfzqhckRJ2njjzJQ1HCq8CpKSqbtEkzyy0glZm+WyylLKiWvHbO0RTnh5yssq0p5JuQwEoOBtiSOu1sQ1aKRSdK+owJC97v+zzpaWAQAAAA=) format('woff2')}@font-face{font-family:'JBM';font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}
+text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" x="20" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<path d="M204 -40V120" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="0" y="0" width="204" height="80" fill="#03040a"/>
+<rect x="0" y="0" width="204" height="80" fill="url(#grid)"/>
+<g class="ln" style="animation-delay:0.49s">
+<path d="M4 12H156L168 24V68H4Z" fill="#00d9ff" fill-opacity=".05"/>
+<path d="M4 12H156L168 24V68H4Z" fill="none" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M156 12L168 24" stroke="#00d9ff" stroke-width="2"/>
+<g filter="url(#g)" opacity=".5"><path transform="translate(16 23) scale(0.75)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#00d9ff"/></g>
+<path transform="translate(16 23) scale(0.75)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#00d9ff"/>
+<text x="42" y="37" font-weight="700" class="cy" style="font-size:13px">Phone</text>
+<text x="16" y="58" class="dim" style="font-size:10px">+91 9082354585</text>
+</g>
+<path d="M204 0V80" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+</svg>
