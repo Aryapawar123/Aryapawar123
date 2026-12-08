@@ -5,19 +5,19 @@
   "stars": 0,
   "forks": 0,
   "followers": 0,
-  "repo_count": 4,
+  "repo_count": 5,
   "prs": 0,
   "prs_merged": 0,
-  "streak_current": 0,
+  "streak_current": 1,
   "streak_longest": 2,
   "hackathon_finals": 5,
   "languages": {
     "Dart": 646138,
     "TypeScript": 416723,
     "HTML": 140561,
+    "Python": 59274,
     "C++": 51523,
     "CMake": 39673,
-    "Python": 13350,
     "Swift": 4828,
     "CSS": 3520,
     "C": 2976,
@@ -26,11 +26,14 @@
     "Objective-C": 76
   },
   "repo_stars": {
+    "GitHub": 0,
+    "Roamly_app_Final": 0,
     "EDUFLOW": 0,
     "EDUFLOW_WEB": 0,
-    "GitHub": 0,
-    "Roamly_app_Final": 0
+    "Aryapawar123": 0
   },
-  "contributions_year": 25,
-  "contributions_all": 27
+  "contributions_year": 28,
+  "contributions_all": 30,
+  "commits_year": 24,
+  "commits_all": 24
 }
