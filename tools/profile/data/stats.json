@@ -1,17 +1,18 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "year": 2026,
   "created_at": "2023-10-26T07:05:49Z",
   "stars": 0,
   "forks": 0,
   "followers": 0,
-  "repo_count": 5,
+  "repo_count": 6,
   "prs": 0,
   "prs_merged": 0,
-  "streak_current": 0,
+  "streak_current": 1,
   "streak_longest": 2,
   "hackathon_finals": 5,
   "languages": {
+    "Jupyter Notebook": 7372010,
     "Dart": 646138,
     "TypeScript": 416723,
     "HTML": 140561,
@@ -30,10 +31,11 @@
     "Roamly_app_Final": 0,
     "EDUFLOW": 0,
     "EDUFLOW_WEB": 0,
-    "Aryapawar123": 0
+    "Aryapawar123": 0,
+    "covid-ct-classification": 0
   },
-  "contributions_year": 28,
-  "contributions_all": 30,
-  "commits_year": 24,
-  "commits_all": 24
+  "contributions_year": 31,
+  "contributions_all": 33,
+  "commits_year": 26,
+  "commits_all": 26
 }
